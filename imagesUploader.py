@@ -3,6 +3,8 @@ import time
 import shutil
 import subprocess
 
+import utils.transport
+import utils.session
 # Configuration
 monitor_folder = r"C:\Users\Shema Leandre\Pictures\coffeee"  # Use raw string to handle Windows paths
 uploaded_folder = r"C:\Users\Shema Leandre\Downloads\embedded\uploadedImages"  # Use raw string for the target folder
